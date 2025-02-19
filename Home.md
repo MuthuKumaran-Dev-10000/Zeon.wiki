@@ -1,4 +1,3 @@
-Welcome to the Zeon wiki!
 Zeon programming language documentation
 
 variable declaration :
@@ -74,58 +73,59 @@ Type casting :
         
 using java/python code in zeon : 
 
-java ` 
+        java ` 
 
-import java.util.*;
+        import java.util.*;
 
-Scanner sc = new Scanner(System.in);
-String name  = sc.nextLine();
-System.out.println("hi "+name);
+        Scanner sc = new Scanner(System.in);
+        String name  = sc.nextLine();
+        System.out.println("hi "+name);
 
-`
+        `
 
-python `
+        python `
 
-n = input("hi enter your age : ")
-print("the user age is : "+n)
+        n = input("hi enter your age : ")
+        print("the user age is : "+n)
 
-`
+        `
+
 FileHandiling : 
 
-with ("filename.txt", w) as VAR {
-    write(VAR, "Hello, Zeon!");
-    write(VAR, "This is a test.");
-}
-with ("filename.txt", r) as VAR {
-    print(VAR); 
-}
+        with ("filename.txt", w) as VAR {
+            write(VAR, "Hello, Zeon!");
+            write(VAR, "This is a test.");
+        }
+        with ("filename.txt", r) as VAR {
+            print(VAR); 
+        }
 
 Exception handling Try Catch :
 
-try {
-    ??statements
-} catch(e) {
-    print(e); 
-    print("_n");
-} finally {
-    print("This will always execute._n");
-}
+        try {
+            ??statements
+        } catch(e) {
+            print(e); 
+            print("_n");
+        } finally {
+            print("This will always execute._n");
+        }
 
 Switch statement : (unfortunately expressions is not added currently)
 
-let num : 2;
+        let num : 2;
 
-switch(num) {
-    case 1 {
-        print("One");
-    }
-    case 2 {
-        print("Two");
-    }
-    case 3 {
-        print("Three");
-    }
-    default {
-        print("Not 1, 2, or 3");
-    }
-}
+        switch(num) {
+            case 1 {
+                print("One");
+            }
+            case 2 {
+                print("Two");
+            }
+            case 3 {
+                print("Three");
+            }
+            default {
+                print("Not 1, 2, or 3");
+            }
+        }
